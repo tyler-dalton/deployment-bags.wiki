@@ -1,5 +1,5 @@
 # Deployment Bags
-
+<!-- markdownlint-disable-next-line MD001 MD026 -->
 ### Real hardware. Real networks. Hands-on learning.
 
 Welcome to the University of Cincinnati's **Deployment Bags** project.
@@ -12,12 +12,12 @@ Instead of relying entirely on simulation, you'll build connections, configure d
 
 **Lab 01: Build It. Connect It. Play.**
 
-![LAN Games banner](https://raw.githubusercontent.com/tyler-dalton/deployment-bags/main/docs/wikki/assets/lab01/screenshots/lan-games-banner.png)
+![LAN Games banner](https://raw.githubusercontent.com/tyler-dalton/deployment-bags/main/docs/wiki/assets/lab01/screenshots/lan-games-banner.png)
 
 Your first challenge is to deploy a local area network, configure your computer's IPv4 settings, and establish a connection to a locally hosted game server.
 
 Once connected, open:
-
+<!-- markdownlint-disable-next-line MD034 -->
 **http://10.0.0.254:3000**
 
 The server runs LAN Games, an interactive collection of network-accessible games hosted entirely within your lab environment.
@@ -31,7 +31,3 @@ The server runs LAN Games, an interactive collection of network-accessible games
 | [Getting Started](Getting-Started) | Equipment, safety, and lab preparation |
 | [Lab 01](Lab-01) | Deployment and gameplay walkthrough |
 | [Troubleshooting](Lab-01#troubleshooting) | Common connectivity problems |
-
----
-
-*IT1080C Computer Networking · University of Cincinnati*
