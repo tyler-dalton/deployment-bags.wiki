@@ -12,7 +12,7 @@ Instead of relying entirely on simulation, you'll build connections, configure d
 
 **Lab 01: Build It. Connect It. Play.**
 
-![lan-games banner](./assets/lab01/screenshots/lan-games-banner.png)
+![LAN Games banner](https://raw.githubusercontent.com/tyler-dalton/deployment-bags/main/docs/wiki/assets/lab01/screenshots/lan-games-banner.png)
 
 Your first challenge is to deploy a local area network, configure your computer's IPv4 settings, and establish a connection to a locally hosted game server.
 
