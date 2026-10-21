@@ -1,5 +1,6 @@
+<!-- markdownlint-disable-next-line MD026 -->
 # Lab 01 — Build It. Connect It. Play.
-
+<!-- markdownlint-disable-next-line MD036 -->
 **IT1080C Computer Networking | Physical Networking Lab**
 
 ## The Challenge
@@ -9,7 +10,7 @@ Your mission is simple: **build a working network and use it to access a local g
 The games are already hosted on a Raspberry Pi inside your isolated lab environment. However, your laptop must be properly connected and configured before you can access them.
 
 Your destination:
-
+<!-- markdownlint-disable-next-line MD034 -->
 **http://10.0.0.254:3000**
 
 You won't need an Internet connection to access this server. Everything happens inside your local network.
@@ -117,9 +118,9 @@ On your Windows laptop:
 5. Right-click the adapter and select **Properties**.
 
 > **[SCREENSHOT NEEDED — 03]** Windows Run dialog with `ncpa.cpl` entered.
-
+<!-- markdownlint-disable-next-line -->
 > **[SCREENSHOT NEEDED — 04]** Network Connections window showing the correct Ethernet adapter.
-
+<!-- markdownlint-disable-next-line -->
 > **Having trouble?**
 > Jump to [Troubleshooting](#troubleshooting).
 
@@ -138,12 +139,12 @@ On your Windows laptop:
 | Preferred DNS server | Leave blank |
 
 The IP address must be unique within your lab network. **Do not use `10.0.0.1` or `10.0.0.254` for your laptop**, as those addresses are reserved for the switch and server.
-
+<!-- markdownlint-disable MD029 -->
 5. Click **OK** to save the configuration.
 6. Close the remaining network settings windows.
 
 > **[SCREENSHOT NEEDED — 05]** IPv4 Properties dialog with example settings completed.
-
+<!-- markdownlint-disable-next-line -->
 > **Having trouble?**
 > Jump to [Troubleshooting](#troubleshooting).
 
@@ -182,7 +183,7 @@ You've assembled your network and configured your laptop. Now it's time to see w
 1. Open your laptop's web browser.
 2. Click the address bar.
 3. Enter:
-
+<!-- markdownlint-disable MD034 -->
 **http://10.0.0.254:3000**
 
 4. Press Enter.
@@ -192,7 +193,7 @@ Use the complete address, including `http://` and `:3000`.
 If your network is working correctly and the game server is available, the LAN Games interface should load.
 
 > **[SCREENSHOT NEEDED — 07]** Successfully loaded LAN Games landing page. Highlight Browser address bar showing `http://10.0.0.254:3000`.
-
+<!-- markdownlint-disable-next-line -->
 > **Having trouble?**
 > Jump to [Troubleshooting](#troubleshooting).
 
@@ -307,7 +308,3 @@ Before concluding the activity, verify that you have:
 - [ ] Accessed LAN Games through the local server.
 - [ ] Inspected the network configuration and ARP table.
 - [ ] Followed your TA's directions for returning the equipment to its initial condition.
-
----
-
-*IT1080C Computer Networking · University of Cincinnati*
